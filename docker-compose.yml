@@ -1,0 +1,24 @@
+services:
+  backend:
+    build:
+      context: ./backend/main
+    ports:
+      - "8000:8000"
+    environment:
+      - DJANGO_SETTINGS_MODULE=administration.settings
+      - DEBUG=0
+      - ALLOWED_HOSTS=*
+    volumes:
+      - backend_media:/app/media
+
+  frontend:
+    build:
+      context: ./frontend/test
+    ports:
+      - "5173:80"
+    depends_on:
+      - backend
+
+volumes:
+  backend_media:
+

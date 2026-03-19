@@ -1,0 +1,91 @@
+.container {
+  display: flex;
+  gap: clamp(18px, 3vw, 32px);
+  padding: 20px clamp(16px, 4vw, 40px) 24px;
+  background: radial-gradient(circle at right top, rgba(0, 229, 255, 0.08), transparent 55%),
+    radial-gradient(circle at left bottom, rgba(246, 180, 0, 0.08), transparent 55%),
+    #050816;
+  color: #eaeaf5;
+  align-items: flex-start;
+}
+
+/* LEFT */
+.left {
+  flex: 0 0 min(260px, 26%);
+}
+
+.date {
+  font-weight: 700;
+  font-size: clamp(0.95rem, 1.3vw, 1.05rem);
+  margin: 0;
+  color: #ffffff;
+}
+
+.location {
+  font-size: clamp(0.8rem, 1.1vw, 0.9rem);
+  margin-top: 5px;
+  color: #b2bedf;
+}
+
+/* RIGHT */
+.right {
+  flex: 1;
+  font-size: clamp(0.85rem, 1.15vw, 0.95rem);
+}
+
+.title {
+  color: #ffffff;
+  font-weight: 700;
+  margin: 0;
+  font-size: clamp(1rem, 1.4vw, 1.1rem);
+}
+
+.company {
+  font-weight: 600;
+  margin: 5px 0;
+}
+
+.mission {
+  color: #f6b400;
+  font-weight: bold;
+  font-style: italic;
+  margin-top: 10px;
+}
+
+.description {
+  margin: 5px 0 10px 0;
+}
+
+.taskBlock {
+  margin-top: 10px;
+}
+
+.list {
+  margin-left: 18px;
+}
+
+.list li {
+  margin-bottom: 5px;
+}
+
+@media (max-width: 992px) {
+  .left {
+    flex: 0 0 180px;
+  }
+}
+
+/* 📱 MOBILE */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .left {
+    width: 100%;
+    margin-bottom: 10px; /* 🔥 espace propre */
+  }
+
+  .right {
+    width: 100%;
+  }
+}

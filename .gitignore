@@ -1,0 +1,33 @@
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Virtualenvs
+venv/
+.venv/
+backend/venv/
+
+# Django
+*.sqlite3
+backend/main/db.sqlite3
+backend/main/media/
+backend/main/staticfiles/
+
+# Node / Vite
+node_modules/
+frontend/**/node_modules/
+frontend/**/dist/
+frontend/**/.vite/
+
+# OS
+Thumbs.db
+Desktop.ini
+

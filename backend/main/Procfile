@@ -1,0 +1,3 @@
+# Procfile for deployment on Heroku, Render, etc.
+# Web server
+web: gunicorn administration.wsgi:application --bind 0.0.0.0:$PORT

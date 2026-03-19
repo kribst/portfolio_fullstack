@@ -1,0 +1,36 @@
+.header {
+  padding: 22px 40px 14px;
+  background: radial-gradient(circle at right top, rgba(0, 229, 255, 0.08), transparent 55%),
+    radial-gradient(circle at left bottom, rgba(246, 180, 0, 0.08), transparent 55%),
+    #050816;
+  border-top: 1px solid rgba(0, 229, 255, 0.2);
+}
+
+.title {
+  color: #ffffff;
+  font-size: 22px;
+  font-weight: bold;
+  margin: 0;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.line {
+  height: 3px;
+  background: linear-gradient(90deg, #00e5ff, #f6b400);
+  margin-top: 8px;
+  width: 100%;
+}
+
+/* 📱 Responsive */
+@media (max-width: 768px) {
+  .title {
+    font-size: 18px;
+    text-align: center;
+  }
+
+  .line {
+    width: 80%;
+    margin: 5px auto;
+  }
+}
